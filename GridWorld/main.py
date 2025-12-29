@@ -5,5 +5,8 @@ def main():
 
     print(world.grid)
 
+    result = world.move('right')
+    print(result)
+
 if __name__ == "__main__":
     main()
